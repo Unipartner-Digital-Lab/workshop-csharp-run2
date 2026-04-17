@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="workshop-csharp.csproj" />
+  <Project Path="tests/workshop-csharp.Tests/workshop-csharp.Tests.csproj" />
+</Solution>
